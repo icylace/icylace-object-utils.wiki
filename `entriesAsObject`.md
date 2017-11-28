@@ -1,4 +1,4 @@
-```
+```ts
 entriesAsObject(entries: [string | number, any][]): object
 ```
 
